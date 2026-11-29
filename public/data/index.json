@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:44:54+09:00",
-  "lastSuccessfulUpdateAt": "2026-11-28T22:44:54+09:00",
+  "generatedAt": "2026-11-29T10:43:36+09:00",
+  "lastSuccessfulUpdateAt": "2026-11-29T10:43:36+09:00",
   "period": {
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-28",
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-29",
     "lookbackDays": 10
   },
   "overallStatus": "success",
   "summary": {
-    "completedEvents": 22,
+    "completedEvents": 19,
     "pendingEvents": 0,
     "fetchErrors": 0,
     "parseErrors": 0,
     "timedOutEvents": 0,
-    "untranslatedCards": 227
+    "untranslatedCards": 195
   },
   "events": [
     {
@@ -301,51 +301,6 @@
       "firstSeenAt": "2026-11-21T10:50:42+09:00",
       "lastCheckedAt": "2026-11-21T10:53:36+09:00",
       "completedAt": "2026-11-21T10:53:36+09:00"
-    },
-    {
-      "id": "standard-league-2026-11-1911361",
-      "name": "Standard League November 19 2026",
-      "eventType": "league",
-      "eventDate": "2026-11-19",
-      "eventDateTime": null,
-      "publishedDate": "2026-11-19",
-      "status": "completed",
-      "deckCount": 11,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-1911361",
-      "dataFile": "./events/standard-league-2026-11-1911361.json",
-      "firstSeenAt": "2026-11-20T10:55:51+09:00",
-      "lastCheckedAt": "2026-11-20T10:58:09+09:00",
-      "completedAt": "2026-11-20T10:58:09+09:00"
-    },
-    {
-      "id": "standard-challenge-16-2026-11-1912858915",
-      "name": "Standard Challenge 16 November 19 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-11-19",
-      "eventDateTime": "2026-11-19T02:00:00",
-      "publishedDate": "2026-11-19",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-11-1912858915",
-      "dataFile": "./events/standard-challenge-16-2026-11-1912858915.json",
-      "firstSeenAt": "2026-11-20T10:55:51+09:00",
-      "lastCheckedAt": "2026-11-20T10:57:56+09:00",
-      "completedAt": "2026-11-20T10:57:56+09:00"
-    },
-    {
-      "id": "standard-challenge-16-2026-11-1912858917",
-      "name": "Standard Challenge 16 November 19 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-11-19",
-      "eventDateTime": "2026-11-19T11:00:00",
-      "publishedDate": "2026-11-19",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-11-1912858917",
-      "dataFile": "./events/standard-challenge-16-2026-11-1912858917.json",
-      "firstSeenAt": "2026-11-20T10:55:51+09:00",
-      "lastCheckedAt": "2026-11-20T10:57:55+09:00",
-      "completedAt": "2026-11-20T10:57:55+09:00"
     }
   ]
 }
