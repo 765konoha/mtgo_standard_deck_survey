@@ -1,22 +1,52 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:25:24+09:00",
-  "lastSuccessfulUpdateAt": "2026-12-02T20:25:24+09:00",
+  "generatedAt": "2026-12-04T00:22:02+09:00",
+  "lastSuccessfulUpdateAt": "2026-12-04T00:22:02+09:00",
   "period": {
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-02",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-04",
     "lookbackDays": 10
   },
   "overallStatus": "success",
   "summary": {
-    "completedEvents": 19,
+    "completedEvents": 17,
     "pendingEvents": 0,
     "fetchErrors": 0,
     "parseErrors": 0,
     "timedOutEvents": 0,
-    "untranslatedCards": 182
+    "untranslatedCards": 167
   },
   "events": [
+    {
+      "id": "standard-league-2026-12-0311361",
+      "name": "Standard League December 3 2026",
+      "eventType": "league",
+      "eventDate": "2026-12-03",
+      "eventDateTime": null,
+      "publishedDate": "2026-12-03",
+      "status": "completed",
+      "deckCount": 5,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-0311361",
+      "dataFile": "./events/standard-league-2026-12-0311361.json",
+      "firstSeenAt": "2026-12-04T00:21:39+09:00",
+      "lastCheckedAt": "2026-12-04T00:22:02+09:00",
+      "completedAt": "2026-12-04T00:22:02+09:00"
+    },
+    {
+      "id": "standard-challenge-16-2026-12-0312860508",
+      "name": "Standard Challenge 16 December 3 2026",
+      "eventType": "challenge",
+      "eventDate": "2026-12-03",
+      "eventDateTime": "2026-12-03T02:00:00",
+      "publishedDate": "2026-12-03",
+      "status": "completed",
+      "deckCount": 8,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0312860508",
+      "dataFile": "./events/standard-challenge-16-2026-12-0312860508.json",
+      "firstSeenAt": "2026-12-04T00:21:39+09:00",
+      "lastCheckedAt": "2026-12-04T00:21:59+09:00",
+      "completedAt": "2026-12-04T00:21:59+09:00"
+    },
     {
       "id": "standard-league-2026-12-0211361",
       "name": "Standard League December 2 2026",
@@ -241,66 +271,6 @@
       "firstSeenAt": "2026-11-26T12:15:17+09:00",
       "lastCheckedAt": "2026-11-26T12:18:53+09:00",
       "completedAt": "2026-11-26T12:18:53+09:00"
-    },
-    {
-      "id": "standard-league-2026-11-2411361",
-      "name": "Standard League November 24 2026",
-      "eventType": "league",
-      "eventDate": "2026-11-24",
-      "eventDateTime": null,
-      "publishedDate": "2026-11-24",
-      "status": "completed",
-      "deckCount": 10,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-2411361",
-      "dataFile": "./events/standard-league-2026-11-2411361.json",
-      "firstSeenAt": "2026-11-24T14:01:45+09:00",
-      "lastCheckedAt": "2026-11-25T07:49:09+09:00",
-      "completedAt": "2026-11-25T07:49:09+09:00"
-    },
-    {
-      "id": "standard-challenge-32-2026-11-2412858969",
-      "name": "Standard Challenge 32 November 24 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-11-24",
-      "eventDateTime": "2026-11-24T18:30:00",
-      "publishedDate": "2026-11-25",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-11-2412858969",
-      "dataFile": "./events/standard-challenge-32-2026-11-2412858969.json",
-      "firstSeenAt": "2026-11-26T12:15:17+09:00",
-      "lastCheckedAt": "2026-11-26T12:19:39+09:00",
-      "completedAt": "2026-11-26T12:19:39+09:00"
-    },
-    {
-      "id": "standard-league-2026-11-2311361",
-      "name": "Standard League November 23 2026",
-      "eventType": "league",
-      "eventDate": "2026-11-23",
-      "eventDateTime": null,
-      "publishedDate": "2026-11-23",
-      "status": "completed",
-      "deckCount": 7,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-2311361",
-      "dataFile": "./events/standard-league-2026-11-2311361.json",
-      "firstSeenAt": "2026-11-24T00:28:54+09:00",
-      "lastCheckedAt": "2026-11-24T00:29:58+09:00",
-      "completedAt": "2026-11-24T00:29:58+09:00"
-    },
-    {
-      "id": "standard-challenge-32-2026-11-2312858960",
-      "name": "Standard Challenge 32 November 23 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-11-23",
-      "eventDateTime": "2026-11-23T21:00:00",
-      "publishedDate": "2026-11-24",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-11-2312858960",
-      "dataFile": "./events/standard-challenge-32-2026-11-2312858960.json",
-      "firstSeenAt": "2026-11-24T14:01:45+09:00",
-      "lastCheckedAt": "2026-11-24T14:03:24+09:00",
-      "completedAt": "2026-11-24T14:03:24+09:00"
     }
   ]
 }
