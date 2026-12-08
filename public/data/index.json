@@ -1,22 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:28:31+09:00",
-  "lastSuccessfulUpdateAt": "2026-12-08T01:28:31+09:00",
+  "generatedAt": "2026-12-08T15:56:02+09:00",
+  "lastSuccessfulUpdateAt": "2026-12-08T15:56:02+09:00",
   "period": {
     "startDate": "2026-11-29",
     "endDate": "2026-12-08",
     "lookbackDays": 10
   },
-  "overallStatus": "success",
+  "overallStatus": "pending",
   "summary": {
-    "completedEvents": 16,
-    "pendingEvents": 0,
+    "completedEvents": 17,
+    "pendingEvents": 1,
     "fetchErrors": 0,
     "parseErrors": 0,
     "timedOutEvents": 0,
-    "untranslatedCards": 139
+    "untranslatedCards": 149
   },
   "events": [
+    {
+      "id": "standard-league-2026-12-0811361",
+      "name": "Standard League December 8 2026",
+      "eventType": "league",
+      "eventDate": "2026-12-08",
+      "eventDateTime": null,
+      "publishedDate": "2026-12-08",
+      "status": "pending_publication",
+      "deckCount": 0,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-0811361",
+      "dataFile": "./events/standard-league-2026-12-0811361.json",
+      "firstSeenAt": "2026-12-08T15:55:31+09:00",
+      "lastCheckedAt": "2026-12-08T15:56:01+09:00",
+      "completedAt": null
+    },
     {
       "id": "standard-league-2026-12-0711361",
       "name": "Standard League December 7 2026",
@@ -31,6 +46,21 @@
       "firstSeenAt": "2026-12-07T11:08:51+09:00",
       "lastCheckedAt": "2026-12-08T01:27:52+09:00",
       "completedAt": "2026-12-08T01:27:52+09:00"
+    },
+    {
+      "id": "standard-challenge-32-2026-12-0712860553",
+      "name": "Standard Challenge 32 December 7 2026",
+      "eventType": "challenge",
+      "eventDate": "2026-12-07",
+      "eventDateTime": "2026-12-07T21:00:00",
+      "publishedDate": "2026-12-08",
+      "status": "completed",
+      "deckCount": 8,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0712860553",
+      "dataFile": "./events/standard-challenge-32-2026-12-0712860553.json",
+      "firstSeenAt": "2026-12-08T15:55:31+09:00",
+      "lastCheckedAt": "2026-12-08T15:56:02+09:00",
+      "completedAt": "2026-12-08T15:56:02+09:00"
     },
     {
       "id": "standard-league-2026-12-0611361",
