@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "events": [
     {
+      "eventId": "standard-league-2026-12-1411361",
+      "eventName": "Standard League December 14 2026",
+      "eventType": "league",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1411361",
+      "status": "pending_publication",
+      "firstSeenAt": "2026-12-14T18:12:52+09:00",
+      "lastCheckedAt": "2026-12-14T18:14:47+09:00",
+      "completedAt": null,
+      "retryCount": 1,
+      "lastResult": {
+        "httpStatus": 200,
+        "deckCount": 0,
+        "reason": "decklists_not_published"
+      },
+      "eventDate": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "eventDateTime": null
+    },
+    {
       "eventId": "standard-league-2026-12-1311361",
       "eventName": "Standard League December 13 2026",
       "eventType": "league",
@@ -19,6 +38,25 @@
       "eventDate": "2026-12-13",
       "publishedDate": "2026-12-13",
       "eventDateTime": null
+    },
+    {
+      "eventId": "standard-challenge-16-2026-12-1312861764",
+      "eventName": "Standard Challenge 16 December 13 2026",
+      "eventType": "challenge",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1312861764",
+      "status": "completed",
+      "firstSeenAt": "2026-12-14T18:12:52+09:00",
+      "lastCheckedAt": "2026-12-14T18:14:48+09:00",
+      "completedAt": "2026-12-14T18:14:48+09:00",
+      "retryCount": 0,
+      "lastResult": {
+        "httpStatus": 200,
+        "deckCount": 8,
+        "reason": "ok"
+      },
+      "eventDate": "2026-12-13",
+      "publishedDate": "2026-12-14",
+      "eventDateTime": "2026-12-13T23:00:00"
     },
     {
       "eventId": "standard-league-2026-12-1211361",
@@ -1072,9 +1110,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-0811361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-16T04:09:51+09:00",
-      "lastCheckedAt": "2026-12-14T04:39:44+09:00",
+      "lastCheckedAt": "2026-12-14T18:12:54+09:00",
       "completedAt": null,
-      "retryCount": 47,
+      "retryCount": 48,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -1205,9 +1243,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-0611361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-16T04:09:51+09:00",
-      "lastCheckedAt": "2026-12-14T04:39:56+09:00",
+      "lastCheckedAt": "2026-12-14T18:13:12+09:00",
       "completedAt": null,
-      "retryCount": 47,
+      "retryCount": 48,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -1357,9 +1395,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-1011361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-11T21:15:05+09:00",
-      "lastCheckedAt": "2026-12-14T04:40:13+09:00",
+      "lastCheckedAt": "2026-12-14T18:13:44+09:00",
       "completedAt": null,
-      "retryCount": 59,
+      "retryCount": 60,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -3067,9 +3105,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-09-2911129",
       "status": "publication_timeout",
       "firstSeenAt": "2026-09-30T19:47:21+09:00",
-      "lastCheckedAt": "2026-12-14T04:40:36+09:00",
+      "lastCheckedAt": "2026-12-14T18:14:15+09:00",
       "completedAt": null,
-      "retryCount": 177,
+      "retryCount": 178,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
