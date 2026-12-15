@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T18:14:49+09:00",
-  "lastSuccessfulUpdateAt": "2026-12-14T18:14:49+09:00",
+  "generatedAt": "2026-12-15T19:23:27+09:00",
+  "lastSuccessfulUpdateAt": "2026-12-15T19:23:27+09:00",
   "period": {
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-14",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-15",
     "lookbackDays": 10
   },
   "overallStatus": "pending",
@@ -14,9 +14,24 @@
     "fetchErrors": 0,
     "parseErrors": 0,
     "timedOutEvents": 0,
-    "untranslatedCards": 199
+    "untranslatedCards": 186
   },
   "events": [
+    {
+      "id": "standard-league-2026-12-1511361",
+      "name": "Standard League December 15 2026",
+      "eventType": "league",
+      "eventDate": "2026-12-15",
+      "eventDateTime": null,
+      "publishedDate": "2026-12-15",
+      "status": "completed",
+      "deckCount": 4,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1511361",
+      "dataFile": "./events/standard-league-2026-12-1511361.json",
+      "firstSeenAt": "2026-12-15T19:22:23+09:00",
+      "lastCheckedAt": "2026-12-15T19:23:25+09:00",
+      "completedAt": "2026-12-15T19:23:25+09:00"
+    },
     {
       "id": "standard-league-2026-12-1411361",
       "name": "Standard League December 14 2026",
@@ -24,12 +39,27 @@
       "eventDate": "2026-12-14",
       "eventDateTime": null,
       "publishedDate": "2026-12-14",
-      "status": "pending_publication",
-      "deckCount": 0,
+      "status": "completed",
+      "deckCount": 7,
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1411361",
       "dataFile": "./events/standard-league-2026-12-1411361.json",
       "firstSeenAt": "2026-12-14T18:12:52+09:00",
-      "lastCheckedAt": "2026-12-14T18:14:47+09:00",
+      "lastCheckedAt": "2026-12-15T19:22:24+09:00",
+      "completedAt": "2026-12-15T19:22:24+09:00"
+    },
+    {
+      "id": "standard-challenge-32-2026-12-1412861771",
+      "name": "Standard Challenge 32 December 14 2026",
+      "eventType": "challenge",
+      "eventDate": "2026-12-14",
+      "eventDateTime": "2026-12-14T21:00:00",
+      "publishedDate": "2026-12-15",
+      "status": "pending_publication",
+      "deckCount": 0,
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1412861771",
+      "dataFile": "./events/standard-challenge-32-2026-12-1412861771.json",
+      "firstSeenAt": "2026-12-15T19:22:23+09:00",
+      "lastCheckedAt": "2026-12-15T19:23:27+09:00",
       "completedAt": null
     },
     {
@@ -301,36 +331,6 @@
       "firstSeenAt": "2026-12-08T01:27:50+09:00",
       "lastCheckedAt": "2026-12-08T01:28:28+09:00",
       "completedAt": "2026-12-08T01:28:28+09:00"
-    },
-    {
-      "id": "standard-league-2026-12-0511361",
-      "name": "Standard League December 5 2026",
-      "eventType": "league",
-      "eventDate": "2026-12-05",
-      "eventDateTime": null,
-      "publishedDate": "2026-12-05",
-      "status": "completed",
-      "deckCount": 6,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-0511361",
-      "dataFile": "./events/standard-league-2026-12-0511361.json",
-      "firstSeenAt": "2026-12-05T22:53:21+09:00",
-      "lastCheckedAt": "2026-12-08T01:27:56+09:00",
-      "completedAt": "2026-12-08T01:27:56+09:00"
-    },
-    {
-      "id": "standard-challenge-16-2026-12-0512860538",
-      "name": "Standard Challenge 16 December 5 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-12-05",
-      "eventDateTime": "2026-12-05T14:00:00",
-      "publishedDate": "2026-12-05",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0512860538",
-      "dataFile": "./events/standard-challenge-16-2026-12-0512860538.json",
-      "firstSeenAt": "2026-12-06T10:57:04+09:00",
-      "lastCheckedAt": "2026-12-06T11:00:25+09:00",
-      "completedAt": "2026-12-06T11:00:25+09:00"
     }
   ]
 }
