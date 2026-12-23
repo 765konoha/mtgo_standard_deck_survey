@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:52:53+09:00",
-  "lastSuccessfulUpdateAt": "2026-12-23T09:52:53+09:00",
+  "generatedAt": "2026-12-24T04:23:55+09:00",
+  "lastSuccessfulUpdateAt": "2026-12-24T04:23:55+09:00",
   "period": {
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-23",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-24",
     "lookbackDays": 10
   },
   "overallStatus": "success",
   "summary": {
-    "completedEvents": 21,
+    "completedEvents": 19,
     "pendingEvents": 0,
     "fetchErrors": 0,
     "parseErrors": 0,
     "timedOutEvents": 0,
-    "untranslatedCards": 188
+    "untranslatedCards": 170
   },
   "events": [
     {
@@ -301,36 +301,6 @@
       "firstSeenAt": "2026-12-16T15:10:28+09:00",
       "lastCheckedAt": "2026-12-16T15:13:09+09:00",
       "completedAt": "2026-12-16T15:13:09+09:00"
-    },
-    {
-      "id": "standard-league-2026-12-1411361",
-      "name": "Standard League December 14 2026",
-      "eventType": "league",
-      "eventDate": "2026-12-14",
-      "eventDateTime": null,
-      "publishedDate": "2026-12-14",
-      "status": "completed",
-      "deckCount": 7,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1411361",
-      "dataFile": "./events/standard-league-2026-12-1411361.json",
-      "firstSeenAt": "2026-12-14T18:12:52+09:00",
-      "lastCheckedAt": "2026-12-15T19:22:24+09:00",
-      "completedAt": "2026-12-15T19:22:24+09:00"
-    },
-    {
-      "id": "standard-challenge-32-2026-12-1412861771",
-      "name": "Standard Challenge 32 December 14 2026",
-      "eventType": "challenge",
-      "eventDate": "2026-12-14",
-      "eventDateTime": "2026-12-14T21:00:00",
-      "publishedDate": "2026-12-15",
-      "status": "completed",
-      "deckCount": 8,
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1412861771",
-      "dataFile": "./events/standard-challenge-32-2026-12-1412861771.json",
-      "firstSeenAt": "2026-12-15T19:22:23+09:00",
-      "lastCheckedAt": "2026-12-16T15:10:30+09:00",
-      "completedAt": "2026-12-16T15:10:30+09:00"
     }
   ]
 }
