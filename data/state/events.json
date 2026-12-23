@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "events": [
     {
+      "eventId": "standard-league-2026-12-2311361",
+      "eventName": "Standard League December 23 2026",
+      "eventType": "league",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-2311361",
+      "status": "completed",
+      "firstSeenAt": "2026-12-23T09:50:46+09:00",
+      "lastCheckedAt": "2026-12-23T09:52:51+09:00",
+      "completedAt": "2026-12-23T09:52:51+09:00",
+      "retryCount": 0,
+      "lastResult": {
+        "httpStatus": 200,
+        "deckCount": 2,
+        "reason": "ok"
+      },
+      "eventDate": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "eventDateTime": null
+    },
+    {
       "eventId": "standard-league-2026-12-2211361",
       "eventName": "Standard League December 22 2026",
       "eventType": "league",
@@ -21,19 +40,38 @@
       "eventDateTime": null
     },
     {
+      "eventId": "standard-challenge-32-2026-12-2212862679",
+      "eventName": "Standard Challenge 32 December 22 2026",
+      "eventType": "challenge",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-2212862679",
+      "status": "completed",
+      "firstSeenAt": "2026-12-23T09:50:46+09:00",
+      "lastCheckedAt": "2026-12-23T09:52:53+09:00",
+      "completedAt": "2026-12-23T09:52:53+09:00",
+      "retryCount": 0,
+      "lastResult": {
+        "httpStatus": 200,
+        "deckCount": 8,
+        "reason": "ok"
+      },
+      "eventDate": "2026-12-22",
+      "publishedDate": "2026-12-23",
+      "eventDateTime": "2026-12-22T18:30:00"
+    },
+    {
       "eventId": "standard-challenge-32-2026-12-2112862670",
       "eventName": "Standard Challenge 32 December 21 2026",
       "eventType": "challenge",
       "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-2112862670",
-      "status": "parse_error",
+      "status": "completed",
       "firstSeenAt": "2026-12-22T21:14:04+09:00",
-      "lastCheckedAt": "2026-12-23T04:43:03+09:00",
-      "completedAt": null,
-      "retryCount": 2,
+      "lastCheckedAt": "2026-12-23T09:50:47+09:00",
+      "completedAt": "2026-12-23T09:50:47+09:00",
+      "retryCount": 0,
       "lastResult": {
         "httpStatus": 200,
-        "deckCount": 0,
-        "reason": "challenge_standings_unreadable"
+        "deckCount": 8,
+        "reason": "ok"
       },
       "eventDate": "2026-12-21",
       "publishedDate": "2026-12-22",
@@ -1452,9 +1490,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-0811361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-16T04:09:51+09:00",
-      "lastCheckedAt": "2026-12-23T04:43:39+09:00",
+      "lastCheckedAt": "2026-12-23T09:51:00+09:00",
       "completedAt": null,
-      "retryCount": 64,
+      "retryCount": 65,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -1585,9 +1623,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-0611361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-16T04:09:51+09:00",
-      "lastCheckedAt": "2026-12-23T04:43:45+09:00",
+      "lastCheckedAt": "2026-12-23T09:51:31+09:00",
       "completedAt": null,
-      "retryCount": 64,
+      "retryCount": 65,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -1737,9 +1775,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-11-1011361",
       "status": "publication_timeout",
       "firstSeenAt": "2026-11-11T21:15:05+09:00",
-      "lastCheckedAt": "2026-12-23T04:43:55+09:00",
+      "lastCheckedAt": "2026-12-23T09:52:01+09:00",
       "completedAt": null,
-      "retryCount": 76,
+      "retryCount": 77,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
@@ -3447,9 +3485,9 @@
       "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-09-2911129",
       "status": "publication_timeout",
       "firstSeenAt": "2026-09-30T19:47:21+09:00",
-      "lastCheckedAt": "2026-12-23T04:44:26+09:00",
+      "lastCheckedAt": "2026-12-23T09:52:20+09:00",
       "completedAt": null,
-      "retryCount": 194,
+      "retryCount": 195,
       "lastResult": {
         "httpStatus": 200,
         "deckCount": 0,
